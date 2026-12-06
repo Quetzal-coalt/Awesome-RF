@@ -54,6 +54,8 @@ A curated list of awesome resources, tools, and projects related to radio freque
 
 ## Databases and Online Resources
 
+- [Tovior PCB Impedance & Insertion-Loss Calculators](https://tovior.com/resources/impedance-calculator/) - Free browser-based microstrip/stripline impedance, reverse trace-width, and high-speed insertion-loss planning calculators.
+
 - **[RF Explorer Online](https://www.rf-explorer.com/)** 🌐: Documentation and guides for the RF Explorer spectrum analyzer tool.
 - **[Signal Identification Guide](https://www.sigidwiki.com/wiki/Signal_Identification_Guide)** 📚: A community database for identifying radio signals.
 
