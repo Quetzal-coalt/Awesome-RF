@@ -25,6 +25,7 @@ A curated list of awesome resources, tools, and projects related to radio freque
 
 - **[Pothos](https://github.com/pothosware/Pothos)** 🧩: An open-source framework for creating, managing, and deploying signal processing algorithms.
 - **[SoapySDR](https://github.com/pothosware/SoapySDR)** 🧼: A vendor-neutral SDR support library.
+- **[vamp-mimo-gpu](https://github.com/SaloQT/vamp-mimo-gpu)**: Cross-vendor zero-CUDA 5G NR GPU PHY engine in Rust and WGSL (Vulkan, Metal, DX12) with 3GPP BG1/BG2 Layered QC-LDPC, Soft-Output MIMO (Slot-VAMP, Cholesky-EP, MMSE), C ABI, Sionna 2.2 wrappers, and a GNU Radio block.
 
 ## SDR Hardware
 
