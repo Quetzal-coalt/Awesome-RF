@@ -188,3 +188,5 @@ A curated list of awesome resources, tools, and projects related to radio freque
 ## Learning Resources
 
 - **[PySDR](https://pysdr.org/)** 📘: A practical guide to SDR and DSP using Python.
+- **[rtl_433 Tutorial](https://ocsaly.com/rtl-433-tutorial/)** 📘: Step-by-step guide to decoding 433 MHz sensors and TPMS with an RTL-SDR, including gain, sample rate and JSON output.
+- **[SDR# Tutorial](https://ocsaly.com/sdrsharp-tutorial/)** 📘: Installing SDR# with an RTL-SDR, the driver step, and the settings that matter (sample rate, gain, demodulator modes, plugins).
